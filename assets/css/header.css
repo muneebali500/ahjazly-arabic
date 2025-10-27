@@ -1,0 +1,36 @@
+header {
+  height: 9rem;
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+}
+
+header .content .nav-wrap {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  transition: var(--transition-base);
+}
+
+header .logo {
+  width: 4rem;
+}
+
+header .title {
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 2rem;
+}
+
+header .nav-wrap:hover .menu {
+  display: flex !important;
+}
+
+header .menu a:hover {
+  transition: var(--transition-base);
+  color: var(--clr-primary) !important;
+}

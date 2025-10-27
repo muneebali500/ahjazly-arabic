@@ -1,0 +1,58 @@
+#hotel-detail-section .tabs > ul li.active {
+  color: var(--clr-primary);
+  border-bottom: 2px solid var(--clr-primary);
+}
+
+#hotel-detail-section .tabs > ul li {
+  cursor: pointer;
+}
+
+.rating-summary {
+  background: #ffffff;
+  font-family: sans-serif;
+  box-shadow: 0 0 24px #184f7814;
+}
+
+.rating-summary .stars {
+  font-size: 20px;
+}
+
+.rating-summary .rating-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.rating-summary .bar-label {
+  min-width: 40px;
+  text-align: right;
+  font-size: 18px;
+  color: #666;
+}
+
+.rating-summary .progress {
+  flex: 1;
+  height: 8px;
+  background-color: #7f7f7f1c;
+}
+
+.rating-summary .progress-bar {
+  background-color: var(--clr-primary);
+}
+
+.rating-summary .bar-count {
+  min-width: 20px;
+  font-size: 18px;
+  color: #666;
+}
+
+.review-card {
+  padding-left: 3rem;
+}
+
+.review-card .reviewer-avatar {
+  width: 10rem;
+  border-radius: 50%;
+  overflow: hidden;
+}

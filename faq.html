@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الاسئلة الشائعة</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/globals.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/common.css" />
+  </head>
+  <body>
+    <header>
+      <div class="main-container">
+        <div class="content" data-animate="fadeIn" data-animate-delay="600">
+          <nav class="nav-wrap position-relative p-4">
+            <img
+              src="assets/images/company-logo.svg"
+              alt="Company Logo"
+              loading="lazy"
+              class="logo"
+            />
+            <span class="title">احجزلي</span>
+
+            <ul
+              class="menu position-absolute p-4 border-lite rounded-15 bg-transparent d-none justify-content-center align-items-center gap-5 text-nowrap"
+              style="top: 100%; left: 50%; transform: translateX(-50%)"
+            >
+              <li><a href="about.html" class="text-white fs-3">من نحن</a></li>
+              <li>
+                <a href="hotel-details.html" class="text-white fs-3"
+                  >تفاصيل الفندق</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="text-white fs-3">تواصل معنا</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero-common">
+        <div class="main-container">
+          <div class="row">
+            <div class="content-wrap">
+              <h1
+                class="section-heading text-center mb-4 text-white"
+                data-animate="fadeInDown"
+                data-animate-delay="200"
+              >
+                الاسئلة الشائعة
+              </h1>
+              <nav
+                aria-label="breadcrumb"
+                data-animate="fadeInUp"
+                data-animate-delay="200"
+              >
+                <ol class="breadcrumb d-flex gap-1 justify-content-center">
+                  <li class="breadcrumb-item">
+                    <a
+                      href="index.html"
+                      class="text-decoration-none clr-gray-3 fs-2"
+                      >الرئيسية
+                    </a>
+                  </li>
+                  <li
+                    class="breadcrumb-item clr-gray-3 fs-2"
+                    aria-current="page"
+                  >
+                    الاسئلة الشائعة
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+
+        <img
+          src="assets/images/hero-vector.png"
+          alt="Hero Vector"
+          loading="lazy"
+          class="position-absolute bottom-0"
+          style="left: 17%; width: 74%"
+        />
+
+        <img
+          src="assets/images/hero-common-paper-aeroplane.svg"
+          alt="Hero Vector"
+          loading="lazy"
+          class="position-absolute"
+          style="left: 30%; top: 34%; width: 4%"
+        />
+      </section>
+
+      <section class="faq-tabs-section py-5">
+        <div class="container">
+          <ul class="nav nav-pills mb-5 gap-4" id="faqTab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link active"
+                id="flights-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#flights"
+                type="button"
+                role="tab"
+                aria-controls="flights"
+                aria-selected="true"
+              >
+                طيران
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="hotels-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#hotels"
+                type="button"
+                role="tab"
+                aria-controls="hotels"
+                aria-selected="false"
+              >
+                فنادق
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="payment-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#payment"
+                type="button"
+                role="tab"
+                aria-controls="payment"
+                aria-selected="false"
+              >
+                الدفع
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="cancellation-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#cancellation"
+                type="button"
+                role="tab"
+                aria-controls="cancellation"
+                aria-selected="false"
+              >
+                الالغاء
+              </button>
+            </li>
+          </ul>
+
+          <div class="tab-content" id="faqTabContent">
+            <div
+              class="tab-pane fade show active"
+              id="flights"
+              role="tabpanel"
+              aria-labelledby="flights-tab"
+            >
+              <div class="accordion" id="accordionFlights">
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingFlightsOne">
+                    <button
+                      class="accordion-button"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFlightsOne"
+                      aria-expanded="true"
+                      aria-controls="collapseFlightsOne"
+                    >
+                      <span class="fw-bold"
+                        >كيف يمكنني حجز فندق أو رحلة من خلال الموقع؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFlightsOne"
+                    class="accordion-collapse collapse show"
+                    aria-labelledby="headingFlightsOne"
+                    data-bs-parent="#accordionFlights"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          كل ما عليك فعله هو إدخال وجهتك وتواريخ السفر في محرك
+                          البحث الموجود في الصفحة الرئيسية. بعد ذلك ستظهر لك
+                          قائمة بالفنادق أو الرحلات المتوفرة. يمكنك تصفيتها
+                          باستخدام الفلاتر لتحديد السعر والتقييم أو الخدمات
+                          المطلوبة. **تأكد من مراجعة كافة تفاصيل الحجز قبل إتمام
+                          عملية الدفع للحصول على أفضل تجربة.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingFlightsTwo">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFlightsTwo"
+                      aria-expanded="false"
+                      aria-controls="collapseFlightsTwo"
+                    >
+                      <span class="fw-bold"
+                        >هل الأسعار المعروضة تشمل الضرائب والرسوم؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFlightsTwo"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingFlightsTwo"
+                    data-bs-parent="#accordionFlights"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          نعم، عادة ما تكون الأسعار المعروضة على الموقع شاملة
+                          للضرائب والرسوم الأساسية الحكومية. **لكن يرجى دائمًا
+                          مراجعة تفاصيل العرض الكاملة لكل خدمة على حدة للتأكد من
+                          عدم وجود أي رسوم إضافية قد تنطبق محليًا (مثل رسوم
+                          المنتجع أو رسوم الخدمة التي تُدفع في الفندق مباشرة).**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingFlightsThree">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFlightsThree"
+                      aria-expanded="false"
+                      aria-controls="collapseFlightsThree"
+                    >
+                      <span class="fw-bold"
+                        >هل يمكنني تعديل أو إلغاء الحجز بعد الدفع؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFlightsThree"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingFlightsThree"
+                    data-bs-parent="#accordionFlights"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          تعتمد إمكانية التعديل أو الإلغاء على سياسات الفندق أو
+                          شركة الطيران المحددة ونوع الحجز الذي اخترته. **لذلك،
+                          ننصح بشدة بمراجعة الشروط والأحكام الخاصة بحجزك قبل
+                          تأكيده، حيث قد يتم تطبيق رسوم إضافية في حال التغيير أو
+                          الإلغاء بعد فترة السماح.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingFlightsFour">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseFlightsFour"
+                      aria-expanded="false"
+                      aria-controls="collapseFlightsFour"
+                    >
+                      <span class="fw-bold"
+                        >ما طرق الدفع المتوفرة على الموقع؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseFlightsFour"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingFlightsFour"
+                    data-bs-parent="#accordionFlights"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          نوفر خيارات دفع متعددة لتناسب احتياجاتك، وتشمل بطاقات
+                          الائتمان الرئيسية مثل **فيزا وماستركارد**. كما يمكن أن
+                          يتوفر خيار الدفع عند الوصول لبعض الفنادق، بالإضافة إلى
+                          خدمات الدفع الإلكتروني المحلية والدولية. **يتم تشفير
+                          جميع معلومات الدفع لضمان أقصى درجات الأمان والسرية.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="tab-pane fade"
+              id="hotels"
+              role="tabpanel"
+              aria-labelledby="hotels-tab"
+            >
+              <div class="accordion" id="accordionHotels">
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingHotelsOne">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseHotelsOne"
+                      aria-expanded="false"
+                      aria-controls="collapseHotelsOne"
+                    >
+                      <span class="fw-bold"
+                        >ما هي سياسة تسجيل الدخول والمغادرة في الفندق؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseHotelsOne"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingHotelsOne"
+                    data-bs-parent="#accordionHotels"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          تختلف الأوقات المحددة لتسجيل الدخول والمغادرة حسب كل
+                          فندق على حدة. **ولكن كقاعدة عامة، يكون تسجيل الدخول
+                          متاحًا بعد الساعة 3:00 مساءً والمغادرة قبل الساعة
+                          12:00 ظهرًا.** يمكنك دائمًا طلب وقت متأخر للمغادرة،
+                          ولكن ذلك يعتمد على توفر الغرف ورسوم إضافية.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingHotelsTwo">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseHotelsTwo"
+                      aria-expanded="false"
+                      aria-controls="collapseHotelsTwo"
+                    >
+                      <span class="fw-bold">هل يشمل الحجز وجبة الإفطار؟</span>
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseHotelsTwo"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingHotelsTwo"
+                    data-bs-parent="#accordionHotels"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          ذلك يعتمد بشكل أساسي على نوع الغرفة والباقة التي
+                          اخترتها أثناء عملية الحجز. **ستجد تفاصيل واضحة حول
+                          تضمين وجبة الإفطار (أو أي وجبات أخرى) في ملخص الحجز
+                          قبل الدفع.** يمكنك دائمًا اختيار باقة تشمل الإفطار
+                          أثناء البحث.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingHotelsThree">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseHotelsThree"
+                      aria-expanded="false"
+                      aria-controls="collapseHotelsThree"
+                    >
+                      <span class="fw-bold"
+                        >هل يمكنني اصطحاب الحيوانات الأليفة؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseHotelsThree"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingHotelsThree"
+                    data-bs-parent="#accordionHotels"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          تسمح بعض الفنادق المحددة باصطحاب الحيوانات الأليفة
+                          مقابل رسوم تنظيف إضافية غير قابلة للاسترداد. **من
+                          الضروري جدًا التأكد من سياسة الفندق مباشرة قبل الحجز
+                          وإخطارهم بوجود حيوان أليف مسبقًا لضمان عدم وجود أي
+                          مفاجآت عند تسجيل الدخول.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingHotelsFour">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseHotelsFour"
+                      aria-expanded="false"
+                      aria-controls="collapseHotelsFour"
+                    >
+                      <span class="fw-bold">هل يوجد مواقف سيارات متاحة؟</span>
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseHotelsFour"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingHotelsFour"
+                    data-bs-parent="#accordionHotels"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          نعم، تتوفر مواقف سيارات في أغلب الفنادق المدرجة على
+                          الموقع لراحة النزلاء. **يرجى الانتباه إلى أن بعض
+                          الفنادق قد تفرض رسومًا يومية مقابل استخدام موقف
+                          السيارات، ويجب التأكد من هذا الأمر في صفحة تفاصيل
+                          الفندق قبل الحجز.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="tab-pane fade"
+              id="payment"
+              role="tabpanel"
+              aria-labelledby="payment-tab"
+            >
+              <div class="accordion" id="accordionPayment">
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingPaymentOne">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapsePaymentOne"
+                      aria-expanded="false"
+                      aria-controls="collapsePaymentOne"
+                    >
+                      <span class="fw-bold">هل يمكنني الدفع بعملة أخرى؟</span>
+                    </button>
+                  </h2>
+                  <div
+                    id="collapsePaymentOne"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingPaymentOne"
+                    data-bs-parent="#accordionPayment"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          يتم إتمام عملية الدفع على الموقع بالعملة المحلية
+                          المحددة أو العملة القياسية للموقع. **يمكنك استخدام
+                          بطاقتك الائتمانية الدولية التي ستقوم بإجراء تحويل
+                          العملات تلقائيًا بناءً على سعر صرف البنك الخاص بك، وقد
+                          تُطبق رسوم صرف.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingPaymentTwo">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapsePaymentTwo"
+                      aria-expanded="false"
+                      aria-controls="collapsePaymentTwo"
+                    >
+                      <span class="fw-bold"
+                        >ماذا يحدث في حال فشل عملية الدفع؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapsePaymentTwo"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingPaymentTwo"
+                    data-bs-parent="#accordionPayment"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          في حال فشل عملية الدفع لأي سبب، ستتلقى إشعارًا فوريًا
+                          بذلك على الشاشة. **نوصي بالتحقق من صلاحية البطاقة،
+                          ووجود رصيد كافٍ، والتأكد من إدخال رمز التحقق (CVV)
+                          بشكل صحيح قبل المحاولة مرة أخرى أو استخدام طريقة دفع
+                          مختلفة.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingPaymentThree">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapsePaymentThree"
+                      aria-expanded="false"
+                      aria-controls="collapsePaymentThree"
+                    >
+                      <span class="fw-bold"
+                        >هل يمكنني استخدام أكثر من بطاقة للدفع؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapsePaymentThree"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingPaymentThree"
+                    data-bs-parent="#accordionPayment"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          عادة لا يسمح نظامنا باستخدام أكثر من بطاقة ائتمانية
+                          واحدة لإتمام معاملة حجز واحدة عبر الإنترنت. **لذلك،
+                          يجب أن يتم دفع قيمة الحجز بالكامل باستخدام طريقة دفع
+                          واحدة.** يمكنك محاولة فصل الحجوزات إذا كنت بحاجة
+                          لاستخدام بطاقتين مختلفتين.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingPaymentFour">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapsePaymentFour"
+                      aria-expanded="false"
+                      aria-controls="collapsePaymentFour"
+                    >
+                      <span class="fw-bold">هل هناك رسوم خفية عند الدفع؟</span>
+                    </button>
+                  </h2>
+                  <div
+                    id="collapsePaymentFour"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingPaymentFour"
+                    data-bs-parent="#accordionPayment"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          نحن نلتزم بالشفافية الكاملة في التسعير. **جميع الرسوم
+                          والضرائب، بما في ذلك رسوم الخدمة، معروضة بوضوح في ملخص
+                          الحجز النهائي قبل أن تضغط على زر تأكيد الدفع.** لن تجد
+                          أي رسوم مفاجئة تُضاف بعد إتمام العملية.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="tab-pane fade"
+              id="cancellation"
+              role="tabpanel"
+              aria-labelledby="cancellation-tab"
+            >
+              <div class="accordion" id="accordionCancellation">
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingCancellationOne">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseCancellationOne"
+                      aria-expanded="false"
+                      aria-controls="collapseCancellationOne"
+                    >
+                      <span class="fw-bold"
+                        >هل أسترد المبلغ كاملاً عند الإلغاء؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseCancellationOne"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingCancellationOne"
+                    data-bs-parent="#accordionCancellation"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          يعتمد استرداد المبلغ بالكامل على سياسة الإلغاء الخاصة
+                          بالحجز الذي اخترته وتوقيت الإلغاء بالنسبة لتاريخ السفر
+                          أو الإقامة. **يتم تحديد ما إذا كان الحجز قابلاً
+                          للاسترداد أم لا في تفاصيل السياسة قبل الدفع، وسيتم
+                          توضيح أي رسوم إلغاء تُفرض إن وجدت.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingCancellationTwo">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseCancellationTwo"
+                      aria-expanded="false"
+                      aria-controls="collapseCancellationTwo"
+                    >
+                      <span class="fw-bold"
+                        >كم يستغرق استرداد المبلغ الملغي؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseCancellationTwo"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingCancellationTwo"
+                    data-bs-parent="#accordionCancellation"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          بعد الموافقة على طلب الإلغاء، تبدأ عملية استرداد
+                          المبلغ على الفور. **عادة ما تستغرق معالجة المبالغ
+                          المستردة وظهورها في حسابك المصرفي ما بين 7 إلى 14 يوم
+                          عمل، اعتمادًا على البنك المصدر للبطاقة.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingCancellationThree">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseCancellationThree"
+                      aria-expanded="false"
+                      aria-controls="collapseCancellationThree"
+                    >
+                      <span class="fw-bold"
+                        >هل يمكنني تعديل تاريخ السفر بدلاً من الإلغاء؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseCancellationThree"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingCancellationThree"
+                    data-bs-parent="#accordionCancellation"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          نعم، يمكنك في كثير من الحالات تعديل تاريخ السفر أو
+                          الإقامة بدلًا من الإلغاء، ولكن هذا يعتمد بشكل كلي على
+                          سياسة الحجز الأصلية. **قد تُفرض رسوم تغيير إدارية أو
+                          قد تضطر لدفع فرق في سعر التذكرة أو الغرفة إذا كان
+                          السعر الجديد أعلى.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="accordion-item"
+                  data-animate="flipInX"
+                  data-animate-delay="200"
+                >
+                  <h2 class="accordion-header" id="headingCancellationFour">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#collapseCancellationFour"
+                      aria-expanded="false"
+                      aria-controls="collapseCancellationFour"
+                    >
+                      <span class="fw-bold"
+                        >ماذا أفعل إذا فات موعد الإلغاء المجاني؟</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="collapseCancellationFour"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="headingCancellationFour"
+                    data-bs-parent="#accordionCancellation"
+                  >
+                    <div class="accordion-body">
+                      <ul class="list-unstyled mb-0">
+                        <li>
+                          إذا تجاوزت فترة الإلغاء المجاني، سيتم خصم مبلغ جزئي أو
+                          كلي من قيمة الحجز وفقًا لشروط السياسة. **في هذه
+                          الحالة، نوصي بالاتصال بفريق خدمة العملاء لدينا لتقييم
+                          خياراتك ومساعدتك في الحصول على أفضل حل ممكن.**
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="position-relative">
+      <div
+        class="main-container pt-5"
+        data-animate="fadeInUp"
+        data-animate-delay="200"
+      >
+        <div class="row g-4">
+          <div class="col-lg-5 mt-0">
+            <div class="d-flex gap-3 align-items-center">
+              <img
+                src="assets/images/footer-logo.svg"
+                alt="Company Logo"
+                loading="lazy"
+                class="logo"
+                style="width: 9%"
+              />
+              <span class="title fs-1 text-white fw-bold">احجزلي</span>
+            </div>
+            <p class="fs-2 clr-gray-3 lh-base mt-4" style="max-width: 37rem">
+              وجهتك المثالية لحجز الفنادق وتذاكر الطيران بأسعار تنافسية وخدمات
+              موثوقة. نوفر لك تجربة حجز سهلة وسريعة تشمل آلاف الوجهات حول
+              العالم، مع خيارات مرنة تناسب جميع الميزانيات.
+            </p>
+
+            <div class="social-icons d-flex gap-3 mt-4">
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-tiktok"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-7 row g-4 g-lg-0">
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">روابط هامة</h4>
+              <ul>
+                <li>
+                  <a href="faq.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >الاسئلة الشائعة</a
+                  >
+                </li>
+                <li>
+                  <a href="flight-search.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تيجة بحث رحلات الطيران</a
+                  >
+                </li>
+                <li>
+                  <a href="hotel-details.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تفاصيل الفندق</a
+                  >
+                </li>
+                <li>
+                  <a href="cart.html">
+                    <span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >العربة</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">روابط اخري</h4>
+              <ul class="clr-gray">
+                <li>
+                  <a href="hotel-search.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >نتيجة بحث الفنادق</a
+                  >
+                </li>
+                <li>
+                  <a href="payment.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تفاصيل الدفع</a
+                  >
+                </li>
+                <li>
+                  <a href="privacy-policy.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >سياسة الخصوصية</a
+                  >
+                </li>
+                <li>
+                  <a href="terms.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >الشروط والاحكام</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">تواصل معنا</h4>
+              <ul class="clr-gray">
+                <li>
+                  <a class="d-flex gap-3">
+                    <i class="fa-solid fa-location-dot icon clr-gray-3"></i>
+                    شارع النزهة امام دار الدفاع الجوي, عمارات السعوديه، محافظة
+                    القاهرة .
+                  </a>
+                </li>
+                <li style="font-family: sans-serif">
+                  <a
+                    href="tel:+1019453861"
+                    class="d-flex gap-3 align-items-center"
+                    ><i class="fa-solid fa-phone clr-gray-3"></i> +101 945
+                    3861</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="mailto:example@example.com"
+                    class="d-flex gap-3 align-items-center"
+                    ><i class="fa-solid fa-envelope clr-gray-3"></i>
+                    example@example.com</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright-text mx-auto mt-5 position-relative">
+          <p class="pt-4 text-center mb-0 clr-gray-3 fs-2">
+            جميع الحقوق محفوظة 2025 منصة قيراطي
+          </p>
+        </div>
+      </div>
+
+      <img
+        src="assets/images/footer-vector.svg"
+        alt="Vector"
+        loading="lazy"
+        class="position-absolute bottom-0 start-0"
+        style="width: 10%"
+      />
+
+      <div
+        class="ellipse-1 position-absolute rounded-circle"
+        style="
+          width: 9rem;
+          height: 9rem;
+          top: -3rem;
+          background-color: #ffffff1c;
+          left: 50%;
+        "
+      ></div>
+      <div
+        class="ellipse-1 position-absolute rounded-circle"
+        style="
+          width: 9rem;
+          height: 9rem;
+          top: -3rem;
+          background-color: #ffffff1c;
+          left: 20%;
+        "
+      ></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

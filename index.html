@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>احجزلي</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/globals.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/common.css" />
+    <link rel="stylesheet" href="assets/css/index.css" />
+  </head>
+  <body>
+    <header>
+      <div class="main-container">
+        <div class="content" data-animate="fadeIn" data-animate-delay="600">
+          <nav class="nav-wrap position-relative p-4">
+            <img
+              src="assets/images/company-logo.svg"
+              alt="Company Logo"
+              loading="lazy"
+              class="logo"
+            />
+            <span class="title">احجزلي</span>
+
+            <ul
+              class="menu position-absolute p-4 border-lite rounded-15 bg-transparent d-none justify-content-center align-items-center gap-5 text-nowrap"
+              style="top: 100%; left: 50%; transform: translateX(-50%)"
+            >
+              <li><a href="about.html" class="text-white fs-3">من نحن</a></li>
+              <li>
+                <a href="hotel-details.html" class="text-white fs-3"
+                  >تفاصيل الفندق</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="text-white fs-3">تواصل معنا</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="home-main">
+      <section id="hero-home" class="hero-home section-padding">
+        <div class="main-container">
+          <div class="content">
+            <h2
+              class="hero-heading"
+              data-animate="fadeInDown"
+              data-animate-delay="150"
+            >
+              رحلتك تبدأ من هنا بحجز واحد خطط لرحلتك و احجز بثقتك و الباقي علينا
+              !
+            </h2>
+            <div
+              class="btn-group d-flex flex-column flex-md-row"
+              data-animate="fadeInUp"
+              data-animate-delay="250"
+            >
+              <button class="button primary-btn">استعرض ارخص الرحلات</button>
+              <button class="button secondary-btn">استكشف ارخص الفنادق</button>
+            </div>
+          </div>
+        </div>
+
+        <img
+          src="assets/images/arrow-vector-girgit.svg"
+          alt="Arrow Vector"
+          loading="lazy"
+          class="position-absolute"
+          style="left: 0; top: 30%"
+          data-animate="fadeIn"
+          data-animate-delay="450"
+        />
+      </section>
+
+      <section id="search-filter" class="search-filter">
+        <div class="main-container">
+          <div
+            class="content py-5 px-3 px-md-5 bg-white rounded-24"
+            data-animate="fadeInUp"
+            data-animate-delay="450"
+          >
+            <div class="btn-group mb-5 d-flex flex-column flex-md-row gap-4">
+              <button
+                class="button primary-btn d-flex align-items-center justify-content-center gap-3"
+              >
+                <span class="fas fa-plane"></span>
+                حجز طيران
+              </button>
+              <button
+                class="button d-flex align-items-center justify-content-center gap-3"
+              >
+                <span class="fas fa-hotel"></span>
+                حجز فندق
+              </button>
+            </div>
+
+            <div
+              class="search-detail-wrap d-flex flex-column flex-lg-row justify-content-between gap-3 p-5 rounded-24"
+            >
+              <div class="flex-grow">
+                <h5 class="clr-gray-1 fs-3 mb-4">الموقع</h5>
+                <div class="d-flex gap-3 align-items-center">
+                  <span class="icon fs-3 fas fa-map-marker-alt"></span>
+                  <select class="fs-2">
+                    <option value="مصر">مصر</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="separator"></div>
+
+              <div>
+                <h5 class="clr-gray-1 fs-3 mb-4">الي</h5>
+                <div class="d-flex gap-3 align-items-center">
+                  <span class="fs-3 clr-gray-2 fas fa-map-marker-alt"></span>
+                  <select class="fs-2">
+                    <option value="مصر">فرنسا</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="separator"></div>
+
+              <div>
+                <h5 class="clr-gray-1 fs-3 mb-4">تسجيل الوصول</h5>
+                <div class="d-flex gap-3 align-items-center">
+                  <span class="fs-3 clr-gray-2 fas fa-calendar-alt"></span>
+                  <select class="fs-2">
+                    <option value="مصر">02 يناير 2024</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="separator"></div>
+
+              <div>
+                <h5 class="clr-gray-1 fs-3 mb-4">تسجيل المغادرة</h5>
+                <div class="d-flex gap-3 align-items-center">
+                  <span class="fs-3 clr-gray-2 fas fa-calendar-alt"></span>
+                  <select class="fs-2">
+                    <option value="مصر">02 يناير 2024</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="separator"></div>
+
+              <div>
+                <h5 class="clr-gray-1 fs-3 mb-4">الضيف</h5>
+                <div class="d-flex gap-3 align-items-center">
+                  <span class="fs-3 clr-gray-2 fas fa-users"></span>
+                  <select class="fs-2">
+                    <option value="مصر">2 بالغين, 2 أطفال</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <button class="button primary-btn">
+                  ابحث
+                  <span class="fas fa-search me-3"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="property-section" class="property-section section-padding">
+        <div class="main-container">
+          <div
+            class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5"
+          >
+            <div>
+              <h2
+                class="section-heading"
+                data-animate="fadeInUp"
+                data-animate-delay="150"
+              >
+                استكشف افضل الفنادق
+              </h2>
+              <h4
+                class="section-subheading mb-4 mb-md-0"
+                data-animate="fadeInUp"
+                data-animate-delay="250"
+              >
+                اطلع علي افضل واهم الفنادق لدينا
+              </h4>
+            </div>
+            <button
+              class="button primary-btn"
+              data-animate="fadeInUp"
+              data-animate-delay="250"
+            >
+              عرض الكل
+            </button>
+          </div>
+
+          <ul class="row row-cols-lg-4 row-cols-md-2 g-4">
+            <li
+              class="property-card"
+              data-animate="fadeInRight"
+              data-animate-delay="150"
+            >
+              <div class="card-image-wrapper">
+                <img
+                  src="assets/images/house.png"
+                  alt="Property Image"
+                  class="card-img-top cover"
+                />
+                <div class="heart-icon-overlay">
+                  <i class="far fa-heart"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="rating-overlay">
+                  <i class="fas fa-star"></i> ٤.٩٦ | ٦٧٢ تعليقات
+                </div>
+
+                <h3 class="card-title">ريجال نورث هيلز</h3>
+                <p class="card-location">
+                  <i class="fas fa-map-marker-alt"></i> نيو ساوث ويلز, استراليا
+                </p>
+
+                <hr class="border-lite" />
+
+                <div class="row row-cols-2 g-2 mb-3 fs-4 fw-medium my-4">
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-bed clr-gray-2"></i>
+                    <span>٥ غرف نوم</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-chart-area clr-gray-2"></i>
+                    <span>٢٦٨ م٢</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-bath clr-gray-2"></i>
+                    <span>٢ حمامات</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-door-open clr-gray-2"></i>
+                    <span>٤ غرف</span>
+                  </div>
+                </div>
+
+                <div
+                  class="d-flex justify-content-between align-items-center mt-5"
+                >
+                  <div class="price-info d-flex align-items-center gap-4">
+                    <span class="price-from fs-4">من</span>
+                    <span class="price fs-2">٥٠٠ جنيها</span>
+                  </div>
+                  <button class="button primary-btn fs-4 px-5 py-3 rounded-15">
+                    عرض التفاصيل
+                  </button>
+                </div>
+              </div>
+            </li>
+            <li
+              class="property-card"
+              data-animate="fadeInUp"
+              data-animate-delay="200"
+            >
+              <div class="card-image-wrapper">
+                <img
+                  src="assets/images/house.png"
+                  alt="Property Image"
+                  class="card-img-top cover"
+                />
+                <div class="heart-icon-overlay">
+                  <i class="far fa-heart"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="rating-overlay">
+                  <i class="fas fa-star"></i> ٤.٩٦ | ٦٧٢ تعليقات
+                </div>
+
+                <h3 class="card-title">ريجال نورث هيلز</h3>
+                <p class="card-location">
+                  <i class="fas fa-map-marker-alt"></i> نيو ساوث ويلز, استراليا
+                </p>
+
+                <hr class="border-lite" />
+
+                <div class="row row-cols-2 g-2 mb-3 fs-4 fw-medium my-4">
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-bed clr-gray-2"></i>
+                    <span>٥ غرف نوم</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-chart-area clr-gray-2"></i>
+                    <span>٢٦٨ م٢</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-bath clr-gray-2"></i>
+                    <span>٢ حمامات</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-door-open clr-gray-2"></i>
+                    <span>٤ غرف</span>
+                  </div>
+                </div>
+
+                <div
+                  class="d-flex justify-content-between align-items-center mt-5"
+                >
+                  <div class="price-info d-flex align-items-center gap-4">
+                    <span class="price-from fs-4">من</span>
+                    <span class="price fs-2">٥٠٠ جنيها</span>
+                  </div>
+                  <button class="button primary-btn fs-4 px-5 py-3 rounded-15">
+                    عرض التفاصيل
+                  </button>
+                </div>
+              </div>
+            </li>
+            <li
+              class="property-card"
+              data-animate="fadeInUp"
+              data-animate-delay="450"
+            >
+              <div class="card-image-wrapper">
+                <img
+                  src="assets/images/house.png"
+                  alt="Property Image"
+                  class="card-img-top cover"
+                />
+                <div class="heart-icon-overlay">
+                  <i class="far fa-heart"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="rating-overlay">
+                  <i class="fas fa-star"></i> ٤.٩٦ | ٦٧٢ تعليقات
+                </div>
+
+                <h3 class="card-title">ريجال نورث هيلز</h3>
+                <p class="card-location">
+                  <i class="fas fa-map-marker-alt"></i> نيو ساوث ويلز, استراليا
+                </p>
+
+                <hr class="border-lite" />
+
+                <div class="row row-cols-2 g-2 mb-3 fs-4 fw-medium my-4">
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-bed clr-gray-2"></i>
+                    <span>٥ غرف نوم</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-chart-area clr-gray-2"></i>
+                    <span>٢٦٨ م٢</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-bath clr-gray-2"></i>
+                    <span>٢ حمامات</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-door-open clr-gray-2"></i>
+                    <span>٤ غرف</span>
+                  </div>
+                </div>
+
+                <div
+                  class="d-flex justify-content-between align-items-center mt-5"
+                >
+                  <div class="price-info d-flex align-items-center gap-4">
+                    <span class="price-from fs-4">من</span>
+                    <span class="price fs-2">٥٠٠ جنيها</span>
+                  </div>
+                  <button class="button primary-btn fs-4 px-5 py-3 rounded-15">
+                    عرض التفاصيل
+                  </button>
+                </div>
+              </div>
+            </li>
+            <li
+              class="property-card"
+              data-animate="fadeInLeft"
+              data-animate-delay="250"
+            >
+              <div class="card-image-wrapper">
+                <img
+                  src="assets/images/house.png"
+                  alt="Property Image"
+                  class="cover"
+                />
+                <div class="heart-icon-overlay">
+                  <i class="far fa-heart"></i>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="rating-overlay">
+                  <i class="fas fa-star"></i> ٤.٩٦ | ٦٧٢ تعليقات
+                </div>
+
+                <h3 class="card-title">ريجال نورث هيلز</h3>
+                <p class="card-location">
+                  <i class="fas fa-map-marker-alt"></i> نيو ساوث ويلز, استراليا
+                </p>
+
+                <hr class="border-lite" />
+
+                <div class="row row-cols-2 g-2 mb-3 fs-4 fw-medium my-4">
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-bed clr-gray-2"></i>
+                    <span>٥ غرف نوم</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-chart-area clr-gray-2"></i>
+                    <span>٢٦٨ م٢</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-bath clr-gray-2"></i>
+                    <span>٢ حمامات</span>
+                  </div>
+                  <div class="col d-flex align-items-center gap-3">
+                    <i class="fas fa-door-open clr-gray-2"></i>
+                    <span>٤ غرف</span>
+                  </div>
+                </div>
+
+                <div
+                  class="d-flex justify-content-between align-items-center mt-5"
+                >
+                  <div class="price-info d-flex align-items-center gap-4">
+                    <span class="price-from fs-4">من</span>
+                    <span class="price fs-2">٥٠٠ جنيها</span>
+                  </div>
+                  <button class="button primary-btn fs-4 px-5 py-3 rounded-15">
+                    عرض التفاصيل
+                  </button>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bottom-wrap">
+          <ul class="d-flex justify-content-between">
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+            <li class="d-flex gap-3">
+              <img
+                src="assets/images/starquadrplet.svg"
+                alt="Icon"
+                loading="lazy"
+              />
+              <span class="text-white fs-3">احجز فندقك المفضل الان</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="deals-section" class="deals-section section-padding bg-lite">
+        <div class="main-container">
+          <div
+            class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5"
+          >
+            <div>
+              <h2
+                class="section-heading"
+                data-animate="fadeInUp"
+                data-animate-delay="150"
+              >
+                استكشف اخر العروض
+              </h2>
+              <h4
+                class="section-subheading mb-4 mb-md-0"
+                data-animate="fadeInUp"
+                data-animate-delay="250"
+              >
+                اطلع علي افضل واهم الفنادق لدينا
+              </h4>
+            </div>
+            <button
+              class="button primary-btn"
+              data-animate="fadeInLeft"
+              data-animate-delay="350"
+            >
+              عرض الكل
+            </button>
+          </div>
+
+          <ul class="row g-4">
+            <li class="col-lg-6">
+              <div
+                class="deal-card early-bird-card p-5"
+                data-animate="fadeInRight"
+                data-animate-delay="150"
+              >
+                <div class="early-bird-img"></div>
+                <div class="early-bird-content">
+                  <h5 class="text-white fw-bold">
+                    وفر حتى ٤٠٪ على الحجوزات المبكرة
+                  </h5>
+                  <p class="clr-gray-3 mb-5">
+                    احجز رحلتك قبل موعد السفر ب ٣٠ يوما او أكثر واستمتع بخصومات
+                    تصل إلى ٤٠٪ على الفنادق والطيران. خطط مبكرا .. و سافر بأقل
+                    تكلفة.
+                  </p>
+                  <button class="button secondary-btn">استكشف الفنادق</button>
+                </div>
+
+                <img
+                  src="assets/images/man-holding-card.png"
+                  alt="Man Holding Card"
+                  loading="lazy"
+                  class="position-absolute bottom-0"
+                  style="width: 35%; left: 2rem"
+                />
+
+                <img
+                  src="assets/images/airplane-yellow-vector.svg"
+                  alt="Arrow Vector"
+                  loading="lazy"
+                  class="position-absolute"
+                  style="left: 45%; bottom: 14%; width: 5%"
+                />
+
+                <img
+                  src="assets/images/arrow-stright.svg"
+                  alt="Arrow Vector"
+                  loading="lazy"
+                  class="position-absolute"
+                  style="left: 10%; top: 2%; width: 15%"
+                />
+              </div>
+            </li>
+
+            <li class="col-lg-6">
+              <div
+                class="deal-card hotel-card p-5"
+                data-animate="fadeInLeft"
+                data-animate-delay="150"
+              >
+                <div class="hotel-card-content">
+                  <h5 class="text-white fw-bold">
+                    عرض العيف اقامة ٣ ليال واصل على ليلة مجانية
+                  </h5>
+                  <p class="clr-gray-3 mb-5">
+                    استمتع بعطلتك الصيفية في افضل المنتجعات واحصل على إقامة
+                    مجانية عند حجز 3 ليال او اكثر. العرض سار على مدار العام
+                    ويشمل جميع الحجوزات السياحية.
+                  </p>
+                  <button class="button secondary-btn">استكشف الفنادق</button>
+                </div>
+
+                <img
+                  src="assets/images/line-vector.svg"
+                  alt="Line Vector"
+                  loading="lazy"
+                  class="position-absolute start-0 bottom-0 w-50"
+                />
+              </div>
+            </li>
+
+            <li class="col-lg-4">
+              <div
+                class="deal-card bottom-card"
+                data-animate="fadeInRight"
+                data-animate-delay="150"
+              >
+                <figure class="flight-img flex-center mb-5">
+                  <img
+                    src="assets/images/airplane.png"
+                    alt="Aeroplane"
+                    loading="lazy"
+                    class="w-75"
+                  />
+                </figure>
+                <h6 class="fs-2 fw-bold">
+                  رحلات طيران بأسعار تبدأ من ٩٩٩ جنيه
+                </h6>
+
+                <a href="#" class="d-flex align-items-md-end">
+                  <button class="button primary-btn w-100">احجز الآن</button>
+                </a>
+
+                <img
+                  src="assets/images/airplane-yellow-vector.svg"
+                  alt="Arrow Vector"
+                  loading="lazy"
+                  class="position-absolute"
+                  style="left: 6%; top: 22%; width: 7%"
+                />
+              </div>
+            </li>
+
+            <li class="col-lg-4">
+              <div
+                class="deal-card bottom-card bottom-card-dark"
+                data-animate="fadeInUp"
+                data-animate-delay="250"
+              >
+                <figure class="flight-img flex-center mb-5">
+                  <img
+                    src="assets/images/money.png"
+                    alt="Money Flying"
+                    loading="lazy"
+                    class="w-50"
+                  />
+                </figure>
+                <h6 class="fs-2 fw-bold text-white">
+                  كاش باك على كل حجز يصل إلى ١٠٪
+                </h6>
+                <p class="clr-gray-3 mb-4">
+                  احجز فندقك أو تذكرتك الآن واحصل على كاش باك فوري ذات ١٠٪ تضاف
+                  إلى محفظتك للاستخدامه في حجوزاتك القادمة. سافر واكسب مع كل
+                  رحلة!
+                </p>
+                <a href="#" class="d-flex align-items-md-end">
+                  <button class="button secondary-btn w-100">
+                    استكشف الفنادق
+                  </button></a
+                >
+              </div>
+            </li>
+
+            <li class="col-lg-4">
+              <div
+                class="deal-card bottom-card"
+                data-animate="fadeInLeft"
+                data-animate-delay="150"
+              >
+                <figure class="flight-img flex-center mb-5">
+                  <img
+                    src="assets/images/airplane.png"
+                    alt="Aeroplane"
+                    loading="lazy"
+                    class="w-75"
+                  />
+                </figure>
+                <h6 class="fs-2 fw-bold">
+                  رحلات طيران بأسعار تبدأ من ٩٩٩ جنيه
+                </h6>
+                <a href="#" class="d-flex align-items-md-end">
+                  <button class="button primary-btn w-100">احجز الآن</button>
+                </a>
+
+                <img
+                  src="assets/images/airplane-yellow-vector.svg"
+                  alt="Arrow Vector"
+                  loading="lazy"
+                  class="position-absolute"
+                  style="left: 6%; top: 22%; width: 7%"
+                />
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FEATURE SECTION STARTS -->
+      <section id="feature-section" class="feature-section section-padding">
+        <div class="main-container">
+          <div class="mb-5">
+            <h2
+              class="section-heading"
+              data-animate="fadeInUp"
+              data-animate-delay="150"
+            >
+              كيف يتم حجزك ؟
+            </h2>
+            <h4
+              class="section-subheading mb-4 mb-md-0"
+              data-animate="fadeInUp"
+              data-animate-delay="250"
+            >
+              اطلع علي خطوات الحجز بسهولة
+            </h4>
+          </div>
+
+          <div class="row g-5">
+            <div class="col-lg-6 h-100">
+              <div
+                class="feature-box box-1"
+                data-animate="fadeInRight"
+                data-animate-delay="150"
+              >
+                <figure class="feature-icon icon-2">
+                  <img
+                    src="assets/images/3d-icon-3.svg"
+                    alt="3d-icon"
+                    loading="lazy"
+                    class="w-50"
+                  />
+                </figure>
+                <div class="feature-text">
+                  <h6>اعزز وجهتك</h6>
+                  <p class="w-75">
+                    احجز وجهتك بناءً على المقاييس والأنشطة والميزانية. تحقق من
+                    إرشادات السفر ومتطلبات التأشيرة ومخاوف السلامة.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="feature-box box-2"
+                data-animate="fadeInRight"
+                data-animate-delay="250"
+              >
+                <figure class="feature-icon icon-2">
+                  <img
+                    src="assets/images/3d-icon-4.svg"
+                    alt="3d-icon"
+                    loading="lazy"
+                    class="w-50"
+                  />
+                </figure>
+                <div class="feature-text">
+                  <h6>احجز تذكرة</h6>
+                  <p class="w-75">
+                    اختر منصات ذات سمعة طيبة أو احجز مباشرة. قراءة المراجعات و
+                    تفهم سياسات الإلغاء.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="feature-box box-3"
+                data-animate="fadeInRight"
+                data-animate-delay="350"
+              >
+                <figure class="feature-icon icon-2">
+                  <img
+                    src="assets/images/3d-icon-1.svg"
+                    alt="3d-icon"
+                    loading="lazy"
+                    class="w-50"
+                  />
+                </figure>
+                <div class="feature-text">
+                  <h6>ادفع واطلق</h6>
+                  <p class="w-75">
+                    تضمن المعاملات الآمنة. خطة رسائل البريد الإلكتروني للتأكيد
+                    ومتابعتها. قم في إعتبارات تأمين السفر لتقلبات غير المتوقعة.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 h-100">
+              <figure
+                class="large-img-card img-card"
+                data-animate="fadeInUp"
+                data-animate-delay="250"
+              ></figure>
+              <div class="row g-3">
+                <div class="col-6">
+                  <figure
+                    data-animate="fadeInUp"
+                    data-animate-delay="200"
+                    class="small-img-card img-card flight-img-card"
+                  ></figure>
+                </div>
+                <div class="col-6">
+                  <figure
+                    data-animate="fadeInUp"
+                    data-animate-delay="300"
+                    class="small-img-card img-card cashback-img-card"
+                  ></figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- FEATURE SECTION ENDS -->
+
+      <!-- TRIPS SECTION ENDS -->
+      <section id="trips-section" class="section-padding bg-lite">
+        <div class="main-container">
+          <div
+            class="d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5"
+          >
+            <div>
+              <h2
+                class="section-heading"
+                data-animate="fadeInUp"
+                data-animate-delay="150"
+              >
+                استكشف افضل الرحلات
+              </h2>
+              <h4
+                class="section-subheading mb-4 mb-md-0"
+                data-animate="fadeInUp"
+                data-animate-delay="250"
+              >
+                اطلع علي افضل واهم الفنادق لدينا
+              </h4>
+            </div>
+            <button
+              class="button primary-btn"
+              data-animate="fadeInRight"
+              data-animate-delay="350"
+            >
+              عرض الكل
+            </button>
+          </div>
+
+          <ul class="row g-4 justify-content-center">
+            <li class="col-lg-3 col-md-6 col-sm-12">
+              <div
+                class="trip-card"
+                data-animate="fadeInRight"
+                data-animate-delay="150"
+              >
+                <figure class="card-img-top-custom"></figure>
+                <div class="card-body-custom">
+                  <h5 class="card-title-custom">رحلة الاسكندرية</h5>
+                  <span class="card-icon-button">
+                    <i class="fas fa-chevron-left"></i>
+                  </span>
+                </div>
+              </div>
+            </li>
+
+            <li class="col-lg-3 col-md-6 col-sm-12">
+              <div
+                class="trip-card"
+                data-animate="fadeInRight"
+                data-animate-delay="250"
+              >
+                <figure class="card-img-top-custom"></figure>
+                <div class="card-body-custom">
+                  <h5 class="card-title-custom">رحلة الاسكندرية</h5>
+                  <span class="card-icon-button">
+                    <i class="fas fa-chevron-left"></i>
+                  </span>
+                </div>
+              </div>
+            </li>
+
+            <li class="col-lg-3 col-md-6 col-sm-12">
+              <div
+                class="trip-card"
+                data-animate="fadeInRight"
+                data-animate-delay="350"
+              >
+                <figure class="card-img-top-custom"></figure>
+                <div class="card-body-custom">
+                  <h5 class="card-title-custom">رحلة الاسكندرية</h5>
+                  <span class="card-icon-button">
+                    <i class="fas fa-chevron-left"></i>
+                  </span>
+                </div>
+              </div>
+            </li>
+
+            <li class="col-lg-3 col-md-6 col-sm-12">
+              <div
+                class="trip-card"
+                data-animate="fadeInRight"
+                data-animate-delay="450"
+              >
+                <figure class="card-img-top-custom"></figure>
+                <div class="card-body-custom">
+                  <h5 class="card-title-custom">رحلة الاسكندرية</h5>
+                  <span class="card-icon-button">
+                    <i class="fas fa-chevron-left"></i>
+                  </span>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- TRIPS SECTION ENDS -->
+    </main>
+
+    <footer class="position-relative">
+      <div
+        class="main-container pt-5"
+        data-animate="fadeInUp"
+        data-animate-delay="200"
+      >
+        <div class="row g-4">
+          <div class="col-lg-5 mt-0">
+            <div class="d-flex gap-3 align-items-center">
+              <img
+                src="assets/images/footer-logo.svg"
+                alt="Company Logo"
+                loading="lazy"
+                class="logo"
+                style="width: 9%"
+              />
+              <span class="title fs-1 text-white fw-bold">احجزلي</span>
+            </div>
+            <p class="fs-2 clr-gray-3 lh-base mt-4" style="max-width: 37rem">
+              وجهتك المثالية لحجز الفنادق وتذاكر الطيران بأسعار تنافسية وخدمات
+              موثوقة. نوفر لك تجربة حجز سهلة وسريعة تشمل آلاف الوجهات حول
+              العالم، مع خيارات مرنة تناسب جميع الميزانيات.
+            </p>
+
+            <div class="social-icons d-flex gap-3 mt-4">
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-tiktok"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-7 row g-4 g-lg-0">
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">روابط هامة</h4>
+              <ul>
+                <li>
+                  <a href="faq.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >الاسئلة الشائعة</a
+                  >
+                </li>
+                <li>
+                  <a href="flight-search.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تيجة بحث رحلات الطيران</a
+                  >
+                </li>
+                <li>
+                  <a href="hotel-details.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تفاصيل الفندق</a
+                  >
+                </li>
+                <li>
+                  <a href="cart.html">
+                    <span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >العربة</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">روابط اخري</h4>
+              <ul class="clr-gray">
+                <li>
+                  <a href="hotel-search.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >نتيجة بحث الفنادق</a
+                  >
+                </li>
+                <li>
+                  <a href="payment.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تفاصيل الدفع</a
+                  >
+                </li>
+                <li>
+                  <a href="privacy-policy.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >سياسة الخصوصية</a
+                  >
+                </li>
+                <li>
+                  <a href="terms.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >الشروط والاحكام</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">تواصل معنا</h4>
+              <ul class="clr-gray">
+                <li>
+                  <a class="d-flex gap-3">
+                    <i class="fa-solid fa-location-dot icon clr-gray-3"></i>
+                    شارع النزهة امام دار الدفاع الجوي, عمارات السعوديه، محافظة
+                    القاهرة .
+                  </a>
+                </li>
+                <li style="font-family: sans-serif">
+                  <a
+                    href="tel:+1019453861"
+                    class="d-flex gap-3 align-items-center"
+                    ><i class="fa-solid fa-phone clr-gray-3"></i> +101 945
+                    3861</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="mailto:example@example.com"
+                    class="d-flex gap-3 align-items-center"
+                    ><i class="fa-solid fa-envelope clr-gray-3"></i>
+                    example@example.com</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright-text mx-auto mt-5 position-relative">
+          <p class="pt-4 text-center mb-0 clr-gray-3 fs-2">
+            جميع الحقوق محفوظة 2025 منصة قيراطي
+          </p>
+        </div>
+      </div>
+
+      <img
+        src="assets/images/footer-vector.svg"
+        alt="Vector"
+        loading="lazy"
+        class="position-absolute bottom-0 start-0"
+        style="width: 10%"
+      />
+
+      <div
+        class="ellipse-1 position-absolute rounded-circle"
+        style="
+          width: 9rem;
+          height: 9rem;
+          top: -3rem;
+          background-color: #ffffff1c;
+          left: 50%;
+        "
+      ></div>
+      <div
+        class="ellipse-1 position-absolute rounded-circle"
+        style="
+          width: 9rem;
+          height: 9rem;
+          top: -3rem;
+          background-color: #ffffff1c;
+          left: 20%;
+        "
+      ></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

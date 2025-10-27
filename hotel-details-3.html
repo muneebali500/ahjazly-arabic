@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تفاصيل الفندق</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/css/globals.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/common.css" />
+    <link rel="stylesheet" href="assets/css/hotel-detail.css" />
+  </head>
+  <body>
+    <header>
+      <div class="main-container">
+        <div class="content" data-animate="fadeIn" data-animate-delay="600">
+          <nav class="nav-wrap position-relative p-4">
+            <img
+              src="assets/images/company-logo.svg"
+              alt="Company Logo"
+              loading="lazy"
+              class="logo"
+            />
+            <span class="title">احجزلي</span>
+
+            <ul
+              class="menu position-absolute p-4 border-lite rounded-15 bg-transparent d-none justify-content-center align-items-center gap-5 text-nowrap"
+              style="top: 100%; left: 50%; transform: translateX(-50%)"
+            >
+              <li><a href="about.html" class="text-white fs-3">من نحن</a></li>
+              <li>
+                <a href="hotel-details.html" class="text-white fs-3"
+                  >تفاصيل الفندق</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="text-white fs-3">تواصل معنا</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero-common">
+        <div class="main-container">
+          <div class="row">
+            <div class="content-wrap">
+              <h1
+                class="section-heading text-center mb-4 text-white"
+                data-animate="fadeInDown"
+                data-animate-delay="200"
+              >
+                تفاصيل الفندق
+              </h1>
+              <nav
+                aria-label="breadcrumb"
+                data-animate="fadeInUp"
+                data-animate-delay="200"
+              >
+                <ol class="breadcrumb d-flex gap-1 justify-content-center">
+                  <li class="breadcrumb-item">
+                    <a
+                      href="index.html"
+                      class="text-decoration-none clr-gray-3 fs-2"
+                      >الرئيسية
+                    </a>
+                  </li>
+                  <li
+                    class="breadcrumb-item clr-gray-3 fs-2"
+                    aria-current="page"
+                  >
+                    تفاصيل الفندق
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+
+        <img
+          src="assets/images/hero-vector.png"
+          alt="Hero Vector"
+          loading="lazy"
+          class="position-absolute bottom-0"
+          style="left: 17%; width: 74%"
+        />
+
+        <img
+          src="assets/images/hero-common-paper-aeroplane.svg"
+          alt="Hero Vector"
+          loading="lazy"
+          class="position-absolute"
+          style="left: 30%; top: 34%; width: 4%"
+        />
+      </section>
+
+      <section id="green-hotel-intro" class="pb-5" style="padding-top: 5rem">
+        <div class="main-container">
+          <div class="overflow-hidden">
+            <div class="row g-5">
+              <div
+                class="col-lg-9 position-relative"
+                data-animate="fadeInRight"
+                data-animate-delay="200"
+              >
+                <figure
+                  class="rounded-24 overflow-hidden"
+                  style="height: 47rem"
+                >
+                  <img
+                    src="assets/images/cafe-building.png"
+                    class="cover"
+                    alt="The Green Hotel & Cafe building exterior"
+                  />
+                  <div
+                    class="position-absolute top-0 start-0 m-5 p-4 rounded-pill bg-white fs-4 flex-center gap-2 lh-1"
+                  >
+                    <i class="fa-solid fa-star clr-secondary"></i>
+                    <span>(٩٣ تقييمات) ٤.٩٣</span>
+                  </div>
+                </figure>
+              </div>
+
+              <div
+                class="col-lg-3"
+                data-animate="fadeInLeft"
+                data-animate-delay="200"
+              >
+                <div class="h-100">
+                  <h3 class="mb-4 fs-2 fw-bold">تفاصيل الخريطة</h3>
+
+                  <div class="rounded-15 p-3 border-lite">
+                    <div class="mb-4">
+                      <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3452.923880529555!2d31.33649667500331!3d30.0754101748805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583f749a567d15%3A0x89e27c1a2d1d4d8c!2z2KzYqti12YQg2K_YrNiz2Kcg2KzYqti12YUg2YXYs9in2K0g2KfZhNiy2K_ZhtipINmF2YPYqtis2YLYs9ip!5e0!3m2!1sar!2seg!4v1700000000000!5m2!1sar!2seg"
+                        width="100%"
+                        height="230"
+                        style="border: 0"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="rounded-15"
+                      ></iframe>
+                    </div>
+
+                    <div class="row g-1 fs-4">
+                      <p>
+                        <i class="fas fa-map-marker-alt me-2 clr-gray-2"></i>
+                        <span class="clr-dark">نيويورك، وست هارلم، أمريكا</span>
+                      </p>
+                      <p>
+                        <i class="fas fa-phone me-2 clr-gray-2"></i>
+                        <span class="clr-dark">٩٧٨٩ (٥٦) ٨٣٤٥٣</span>
+                      </p>
+                      <p>
+                        <i class="fas fa-envelope me-2 clr-gray-2"></i>
+                        <span class="clr-dark">example@gmail.com</span>
+                      </p>
+                    </div>
+
+                    <div class="mt-4">
+                      <button class="button primary-btn w-100">
+                        احجز الآن
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="hotel-detail-section" style="padding-bottom: 5rem">
+        <div class="main-container">
+          <div
+            class="bg-lite rounded-15 overflow-hidden mb-5"
+            data-animate="fadeInUp"
+            data-animate-delay="200"
+          >
+            <div class="px-5 pt-5 row g-5">
+              <div class="col-md-7 col-lg-9">
+                <div>
+                  <h4 class="fs-2 fw-bold text-black mb-4">ريجال نورث هيلز</h4>
+                  <p class="clr-gray-1 fs-3">
+                    <i class="fas fa-map-marker-alt me-2"></i>
+                    <span class="clr-dark">نيويورك، وست هارلم، أمريكا</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="col-md-5 col-lg-3">
+                <div class="row g-4 mb-4">
+                  <div class="col-6">
+                    <p class="fs-3">
+                      <i class="clr-gray-2 fas fa-house me-2"></i>
+                      <span class="clr-dark">4 غرف</span>
+                    </p>
+                  </div>
+                  <div class="col-6">
+                    <p class="fs-3">
+                      <i class="clr-gray-2 fas fa-ruler-combined me-2"></i>
+                      <span class="clr-dark">168 م2</span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="row g-4">
+                  <div class="col-6">
+                    <p class="fs-3">
+                      <i class="clr-gray-2 fas fa-bed me-2"></i>
+                      <span class="clr-dark">5 غرف نوم</span>
+                    </p>
+                  </div>
+                  <div class="col-6">
+                    <p class="fs-3">
+                      <i class="clr-gray-2 fas fa-bath me-2"></i>
+                      <span class="clr-dark">2 حمامات</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <hr style="border: 2px solid #6d6d6d36" />
+
+            <div class="tabs px-5 pt-2 pb-5">
+              <ul class="d-flex gap-5">
+                <li class="fs-3">عن الفندق</li>
+                <li class="fs-3">الخدمات</li>
+                <li class="fs-3 active">التقييمات</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="row g-5">
+            <div
+              class="col-lg-9"
+              data-animate="slideInRight"
+              data-animate-delay="150"
+            >
+              <div class="row g-5">
+                <h4 class="fs-1 fw-bold text-black mb-4">(2) مراجعات</h4>
+
+                <div class="review-card d-flex align-items-center gap-5">
+                  <figure class="reviewer-avatar">
+                    <img
+                      src="assets/images/user-pic.png"
+                      alt="User Pic"
+                      loading="lazy"
+                      class="cover"
+                    />
+                  </figure>
+
+                  <div class="reviewer-info">
+                    <div class="reviewer-header flex-between mb-4">
+                      <h4 class="reviewer-name fs-1 fw-bold">محمد ياسر</h4>
+                      <div class="review-stars fs-3">
+                        <i class="fas fa-star clr-secondary"></i>
+                        <i class="fas fa-star clr-secondary"></i>
+                        <i class="fas fa-star clr-secondary"></i>
+                        <i class="fas fa-star clr-secondary"></i>
+                        <i class="far fa-star clr-gray-2"></i>
+                      </div>
+                    </div>
+                    <div class="review-text fs-2 clr-gray-1">
+                      حجزت الفندق مسبقا عبر الموقع ووصولنا جيد الاستقبال، وكل شي
+                      بالشمالي قبل المعاد الخاص بيوم واحد، خدمة ممتازة فندق بحق.
+                    </div>
+                  </div>
+                </div>
+
+                <hr style="border: 2px solid #6d6d6d36" />
+
+                <div class="review-card d-flex align-items-center gap-5 mb-5">
+                  <figure class="reviewer-avatar">
+                    <img
+                      src="assets/images/user-pic.png"
+                      alt="User Pic"
+                      loading="lazy"
+                      class="cover"
+                    />
+                  </figure>
+
+                  <div class="reviewer-info">
+                    <div class="reviewer-header flex-between mb-4">
+                      <h4 class="reviewer-name fs-1 fw-bold">محمد ياسر</h4>
+                      <div class="review-stars fs-3">
+                        <i class="fas fa-star clr-secondary"></i>
+                        <i class="fas fa-star clr-secondary"></i>
+                        <i class="fas fa-star clr-secondary"></i>
+                        <i class="fas fa-star clr-secondary"></i>
+                        <i class="far fa-star clr-gray-2"></i>
+                      </div>
+                    </div>
+                    <div class="review-text fs-2 clr-gray-1">
+                      حجزت الفندق مسبقا عبر الموقع ووصولنا جيد الاستقبال، وكل شي
+                      بالشمالي قبل المعاد الخاص بيوم واحد، خدمة ممتازة فندق بحق.
+                    </div>
+                  </div>
+                </div>
+
+                <h2 class="section-heading">ما تقييمك للفندق ؟</h2>
+
+                <div class="review-stars fs-1">
+                  <i class="fa-regular fa-star clr-secondary"></i>
+                  <i class="fa-regular fa-star clr-secondary"></i>
+                  <i class="fa-regular fa-star clr-secondary"></i>
+                  <i class="fa-regular fa-star clr-secondary"></i>
+                  <i class="fa-regular fa-star clr-secondary"></i>
+                </div>
+
+                <div>
+                  <h4 class="fs-2 fw-bold">ملاحظات</h4>
+
+                  <textarea
+                    rows="4"
+                    placeholder="اكتب ملاحظتك.."
+                    class="p-4 clr-gray-1 rounded-15 w-100 fs-2"
+                  ></textarea>
+                </div>
+
+                <div>
+                  <button class="button primary-btn">ارسال الملاحظة</button>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="col-lg-3"
+              data-animate="slideInLeft"
+              data-animate-delay="150"
+            >
+              <div class="rating-summary p-5 rounded-15">
+                <div class="rating-title fs-2 fw-bold text-black mb-5">
+                  متوسط التقييم
+                </div>
+                <div class="overall-rating d-flex gap-4 mb-5">
+                  <span class="rating-numbe fs-2">4.5</span>
+                  <div class="stars">
+                    <i class="fas fa-star clr-secondary"></i>
+                    <i class="fas fa-star clr-secondary"></i>
+                    <i class="fas fa-star clr-secondary"></i>
+                    <i class="fas fa-star clr-secondary"></i>
+                    <i class="fas fa-star clr-gray-3"></i>
+                  </div>
+                </div>
+
+                <div class="rating-bar d-flex align-items-center">
+                  <span class="bar-count me-2"> 5 </span>
+
+                  <div class="progress flex-grow-1">
+                    <div class="progress-bar" style="width: 90%"></div>
+                  </div>
+
+                  <span class="bar-label ms-2">90%</span>
+                </div>
+
+                <div class="rating-bar d-flex align-items-center">
+                  <span class="bar-count me-2"> 4 </span>
+                  <div class="progress flex-grow-1">
+                    <div class="progress-bar" style="width: 75%"></div>
+                  </div>
+                  <span class="bar-label ms-2">75%</span>
+                </div>
+
+                <div class="rating-bar d-flex align-items-center">
+                  <span class="bar-count me-2"> 3 </span>
+                  <div class="progress flex-grow-1">
+                    <div class="progress-bar" style="width: 75%"></div>
+                  </div>
+                  <span class="bar-label ms-2">75%</span>
+                </div>
+
+                <div class="rating-bar d-flex align-items-center">
+                  <span class="bar-count me-2"> 2 </span>
+                  <div class="progress flex-grow-1">
+                    <div class="progress-bar" style="width: 75%"></div>
+                  </div>
+                  <span class="bar-label ms-2">75%</span>
+                </div>
+
+                <div class="rating-bar d-flex align-items-center">
+                  <span class="bar-count me-2"> 1 </span>
+                  <div class="progress flex-grow-1">
+                    <div class="progress-bar" style="width: 20%"></div>
+                  </div>
+                  <span class="bar-label ms-2">20%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="position-relative">
+      <div
+        class="main-container pt-5"
+        data-animate="fadeInUp"
+        data-animate-delay="200"
+      >
+        <div class="row g-4">
+          <div class="col-lg-5 mt-0">
+            <div class="d-flex gap-3 align-items-center">
+              <img
+                src="assets/images/footer-logo.svg"
+                alt="Company Logo"
+                loading="lazy"
+                class="logo"
+                style="width: 9%"
+              />
+              <span class="title fs-1 text-white fw-bold">احجزلي</span>
+            </div>
+            <p class="fs-2 clr-gray-3 lh-base mt-4" style="max-width: 37rem">
+              وجهتك المثالية لحجز الفنادق وتذاكر الطيران بأسعار تنافسية وخدمات
+              موثوقة. نوفر لك تجربة حجز سهلة وسريعة تشمل آلاف الوجهات حول
+              العالم، مع خيارات مرنة تناسب جميع الميزانيات.
+            </p>
+
+            <div class="social-icons d-flex gap-3 mt-4">
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-tiktok"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+              <a href="#" class="social-icon flex-center rounded-circle">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-7 row g-4 g-lg-0">
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">روابط هامة</h4>
+              <ul>
+                <li>
+                  <a href="faq.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >الاسئلة الشائعة</a
+                  >
+                </li>
+                <li>
+                  <a href="flight-search.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تيجة بحث رحلات الطيران</a
+                  >
+                </li>
+                <li>
+                  <a href="hotel-details.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تفاصيل الفندق</a
+                  >
+                </li>
+                <li>
+                  <a href="cart.html">
+                    <span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >العربة</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">روابط اخري</h4>
+              <ul class="clr-gray">
+                <li>
+                  <a href="hotel-search.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >نتيجة بحث الفنادق</a
+                  >
+                </li>
+                <li>
+                  <a href="payment.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >تفاصيل الدفع</a
+                  >
+                </li>
+                <li>
+                  <a href="privacy-policy.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >سياسة الخصوصية</a
+                  >
+                </li>
+                <li>
+                  <a href="terms.html"
+                    ><span class="ms-2"
+                      ><img
+                        src="assets/images/two-arrow.svg"
+                        alt=" Two arrows"
+                        loading="lazy"
+                        class="icon" /></span
+                    >الشروط والاحكام</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-4 col-6">
+              <h4 class="nav-title">تواصل معنا</h4>
+              <ul class="clr-gray">
+                <li>
+                  <a class="d-flex gap-3">
+                    <i class="fa-solid fa-location-dot icon clr-gray-3"></i>
+                    شارع النزهة امام دار الدفاع الجوي, عمارات السعوديه، محافظة
+                    القاهرة .
+                  </a>
+                </li>
+                <li style="font-family: sans-serif">
+                  <a
+                    href="tel:+1019453861"
+                    class="d-flex gap-3 align-items-center"
+                    ><i class="fa-solid fa-phone clr-gray-3"></i> +101 945
+                    3861</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="mailto:example@example.com"
+                    class="d-flex gap-3 align-items-center"
+                    ><i class="fa-solid fa-envelope clr-gray-3"></i>
+                    example@example.com</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="copyright-text mx-auto mt-5 position-relative">
+          <p class="pt-4 text-center mb-0 clr-gray-3 fs-2">
+            جميع الحقوق محفوظة 2025 منصة قيراطي
+          </p>
+        </div>
+      </div>
+
+      <img
+        src="assets/images/footer-vector.svg"
+        alt="Vector"
+        loading="lazy"
+        class="position-absolute bottom-0 start-0"
+        style="width: 10%"
+      />
+
+      <div
+        class="ellipse-1 position-absolute rounded-circle"
+        style="
+          width: 9rem;
+          height: 9rem;
+          top: -3rem;
+          background-color: #ffffff1c;
+          left: 50%;
+        "
+      ></div>
+      <div
+        class="ellipse-1 position-absolute rounded-circle"
+        style="
+          width: 9rem;
+          height: 9rem;
+          top: -3rem;
+          background-color: #ffffff1c;
+          left: 20%;
+        "
+      ></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
